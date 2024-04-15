@@ -32,6 +32,6 @@ The circuit described here uses a BMP180 sensor connected to an Arduino board. T
 
 #### Note:
 - This circuit is a simple example of how to interface with a BMP180 sensor using an Arduino. It can be expanded upon with additional sensors or functionality depending on the project requirements.
-- The LCD Library used is from ECE 484, Embedded Systems, by Dr. Peter Jamieson.
+- The LCD Library used in this project is from ECE 484, Embedded Systems, by Dr. Peter Jamieson.
 
 By using this circuit, users can obtain atmospheric pressure and temperature data, which can be valuable for various applications such as weather monitoring, altitude measurement, or even as part of a larger environmental sensing system.
