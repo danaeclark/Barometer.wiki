@@ -7,6 +7,6 @@ SCL - SCL (A5 for I2C Clock)
 SDA - SDA (A4 for for I2C Data)
 
 ## LCD Wiring
-
+![](https://github.com/danaeclark/Barometer/blob/main/LCD%20Wiring.png)
 
 [Demo](https://youtu.be/S6ixB7q1GE0)
