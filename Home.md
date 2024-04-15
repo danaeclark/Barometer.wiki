@@ -1,5 +1,7 @@
 # Welcome to the BMP180 wiki!
 
+## Circuit Operation
+
 ## [README and Files](https://github.com/danaeclark/Barometer)
 
 ## BMP180 Wiring
