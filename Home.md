@@ -5,9 +5,10 @@
 * GND - GND
 * SCL - SCL (A5 for I2C Clock)
 * SDA - SDA (A4 for for I2C Data)
+<img src="https://github.com/danaeclark/Barometer/blob/main/BMP180Wiring.png" width="500" height="500">
 
 ## LCD Wiring
-![](https://github.com/danaeclark/Barometer/blob/main/LCD%20Wiring.png)
+<img src="https://github.com/danaeclark/Barometer/blob/main/LCD%20Wiring.png" width="500" height="500">
 
 ## [Youtube Circuit Demonstration](https://youtu.be/S6ixB7q1GE0)
 
