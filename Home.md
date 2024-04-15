@@ -12,3 +12,5 @@
 
 ## [Youtube Circuit Demonstration](https://youtu.be/S6ixB7q1GE0)
 
+## [README](https://github.com/danaeclark/Barometer/edit/main/README.md)
+
