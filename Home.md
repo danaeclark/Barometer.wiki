@@ -1,4 +1,6 @@
-# Welcome to the Barometer wiki!
+# Welcome to the BMP180 wiki!
+
+## [README](https://github.com/danaeclark/Barometer)
 
 ## BMP180 Wiring
 * VCC - 3.3 V
@@ -12,5 +14,4 @@
 
 ## [Youtube Circuit Demonstration](https://youtu.be/S6ixB7q1GE0)
 
-## [README](https://github.com/danaeclark/Barometer)
 
