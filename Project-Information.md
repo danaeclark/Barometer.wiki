@@ -5,7 +5,7 @@ The circuit described here uses a BMP180 sensor connected to an Arduino board. T
 ### Components:
 - **BMP180 Sensor**: This sensor is capable of providing accurate pressure and temperature readings. It communicates with the Arduino through the I2C bus.
 - **Arduino Board**: In this case, an Arduino Uno is used. The Arduino serves as the brains of the operation, reading data from the BMP180 and controlling the display.
-- **Display (not shown)**: A display such as an LCD is typically used to show the sensor readings. This could be connected to the Arduino as well.
+- **Display**: A display such as an LCD is typically used to show the sensor readings. This could be connected to the Arduino as well.
 
 ### Operation:
 1. **Power Supply**:
