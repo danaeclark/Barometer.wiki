@@ -1,6 +1,6 @@
 # Welcome to the BMP180 wiki!
 
-## Circuit Operation
+## [Project  Information](https://github.com/danaeclark/Barometer/wiki/Project-Information)
 
 ## [README and Files](https://github.com/danaeclark/Barometer)
 
